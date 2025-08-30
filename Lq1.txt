@@ -1,0 +1,109 @@
+Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\teofi> cd DOWNLOADS
+
+C:\Users\teofi\Downloads> mkdir TEOFILO_R_OS-LQ1
+
+C:\Users\teofi\Downloads> cd TEOFILO_R_OS-LQ1
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> mkdir src common installer cache user
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> cd src
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\src>cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> mkdir src\a src\b src\c src\d src\d src\e src\e src\f src\g
+A subdirectory or file src\d already exists.
+Error occurred while processing: src\d.
+A subdirectory or file src\e already exists.
+Error occurred while processing: src\e.
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> cd src
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\src> mkdir src\a src\b src\c src\d src\e src\f src\g
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\src>cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> cd common
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\common> mkdir common\h common\i common\j common\k common\l common\m
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\common> cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> cd installer
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\installer> mkdir installer_folder
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\installer> cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> cd cache
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\cache> mkdir a\b\c\d\e\f\g\h\i\j\k\l\m\n\o\p\q\r\s\t\u\v\w\x\y\z
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\cache>mkdir 1\2\3\4\5\6\7\8\9\10
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\cache>cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1> cd user
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user> mkdir user_jerico user_eliza user_juan
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user> cd user_jerico
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico> mkdir user_profile user_settings user_preferences
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico> cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user> cd user_eliza
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_eliza> mkdir user_profile user_settings user_preferences
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_eliza>cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user> cd user_juan
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_juan> mkdir user_profile user_settings user_preferences
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_juan> cd
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_juan
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_juan> cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user> cd user_jerico
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico> cd user_settings
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico\user_settings>mkdir OSverions Appversion
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico\user_settings>cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico> xcopy user_jerico\user_profile\user_eliza\user_profile /E
+File not found - user_profile
+0 File(s) copied
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico>cd user_profile
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico\user_profile> xcopy user_jerico\user_profile\user_eliza\user_profile /E
+File not found - user_profile
+0 File(s) copied
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico\user_profile> xcopy user\jerico\user_profileuser\user_eliza\user_profile /E
+File not found - user_profile
+0 File(s) copied
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico\user_profile> xcopy user_jerico\user_settings\user_eliza\user_settings /E
+File not found - user_settings
+0 File(s) copied
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico\user_profile> cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user> cd user_eliza
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_eliza> mkdir user_eliza\user_profile\Eliza_Taylor_Placeholder
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_eliza> ren user_eliza\user_profile\Eliza_Taylor_Placeholder ElizaTaylor
+
+C:\Users\teofi\Downloads\TEOFILO_R_OS-LQ1\user\user_eliza>
